@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <p>表单容器：主要作用是包裹所有的表单控件</p>
+  <form action="">
+    <!-- 1.单行文本框和密码框 -->
+    <ul>
+      <li>
+        <label>账号: <input type="text" placeholder="请输入账号" name="username" accesskey="s" autocomplete="off"></label>
+      </li>
+      <li>
+        密码: <input type="password" placeholder="请输入密码" name="pwd" maxlength="6">
+      </li>
+      <!-- 2.单选框和复选框 文件域-->
+      <li>
+        性别：
+        <!-- lable方式一  for id 关联-->
+        <input type="radio" name="sex" value="女" checked id="nv">
+        <label for="nv">女</label>
+        <input type="radio" name="sex" value="男" id="nan">
+        <label for="nan">男</label>
+      </li>
+      <li>
+        爱好：
+        <!-- lable方式二  直接包起来-->
+        <label><input type="checkbox" name="hobby" value="篮球" checked> 篮球</label>
+        <label><input type="checkbox" name="hobby" value="足球"> 足球</label>
+        <label><input type="checkbox" name="hobby" value="跑步"> 跑步</label>
+      </li>
+      <li>
+        头像：<input type="file" name="file" multiple accept=".exe,.png">
+      </li>
+      <li>
+        留言
+        <textarea name="msg" cols="30" rows="10" placeholder="请输入留言"></textarea>
+      </li>
+      <li>
+        <select name="city" id="">
+          <option value="bj">北京</option>
+          <option value="sh" selected>上海</option>
+          <option value="gz">广州</option>
+        </select>
+      </li>
+      <li>
+        <button disabled>登录</button>
+      </li>
+    </ul>
+  </form>
+</body>
+
+</html>
